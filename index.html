@@ -172,7 +172,7 @@ const SITE = {
 
   prefix: "Prof.",
   name: "Benoît Clement",
-  title: "Professor, Institut Polytechnique de Paris",
+  title: "Professor, ENSTA – Institut Polytechnique de Paris",
   affiliations: [
     "Director of the College of Information & Computer Sciences, ENSTA",
     "Lab-STICC (UMR CNRS 6285)",
@@ -190,8 +190,8 @@ const SITE = {
   stats: [
     ["12 years", "of leadership",          "Team, UMR site, department, then a UFR of 225 people"],
     ["26",       "PhD students",           "18 defended, 8 ongoing, 12 international joint theses"],
-    ["168",      "publications",           "37 journal papers (18 in Q1), 105 conference papers"],
-    ["24",       "PhD & HDR committees",   "10 as reviewer, 5 as president"],
+    ["170",      "publications",           "38 journal papers (18 in Q1), 106 conference papers, h-index 19"],
+    ["24",       "PhD & HDR committees",   "10 as reviewer, 5 as president; 4 invited talks incl. a plenary keynote"],
   ],
 
   profile: [
@@ -225,7 +225,9 @@ const SITE = {
     ["2022–2024", "Researcher at IRL CROSSING, Adelaide", "Collision avoidance between autonomous systems."],
     ["2020–2026", "Steering Committee of CORMORANT", "Lab-STICC, IRENav, LabISEN and Thales."],
     ["2019–2022", "Expert for the Images & Réseaux competitiveness cluster", ""],
-    ["2019–2020", "Visiting Professor, Flinders University (8 months)", "With Prof. Karl Sammut."],
+    ["2019–2020", "Visiting Professor, Flinders University (8 months)", "With Prof. Karl Sammut. Funded by AID (ERE programme) and Région Bretagne."],
+    ["2017, 2019", "Visiting Professor, Universidad Nacional de La Plata, Argentina (2 × 3 weeks)", "With Prof. F. Garelli. Sliding mode control for underwater robotics."],
+    ["2014–2015", "Visiting Professor, Ocean University of China, Qingdao (2 × 1 month)", "With M. Li and R. Yang. Robust control for marine robotics."],
     ["2017–2021", "Site Head of Lab-STICC at ENSTA Bretagne", ""],
     ["2014–2017", "Head of the Ocean Sensing and Mapping team, ENSTA Bretagne", ""],
     ["2011–2016", "Project Manager, Pôle Mer Bretagne Atlantique", "Maritime safety and security."],
@@ -236,8 +238,6 @@ const SITE = {
 
   // Research grants obtained: [project, funding, amount, period, role, topic]
   grants: [
-    ["ORION",       "CIMO / AID (IP Paris)", "350 k€", "2027–2031", "Co-PI",       "Optimization and robustness for operational nonlinear systems"],
-    ["COL-SEA-ROAD","IP Paris seed funding", "10 k€",  "2027",      "PI",          "Collision avoidance at sea and on the road, with NTU Singapore"],
     ["TRUSTEDNEWS", "ASTRID / ANR",          "500 k€", "2026–2029", "Participant", "Trusted AI for printed press analysis"],
     ["PANOPTES",    "AID",                   "500 k€", "2026–2030", "PI",          "COLREGs experiments and human factors"],
     ["COLMOON",     "Univ. of Adelaide",     "30 k€",  "2025",      "PI",          "Transposition of COLREGs to lunar exploration"],
@@ -248,16 +248,18 @@ const SITE = {
     ["COCHON",      "Thales",                "10 k€",  "2021",      "PI",          "Cooperative control for hazardous occurrences in navigation"],
     ["RoFiCom",     "AID",                   "300 k€", "2020–2023", "Co-PI",       "Robustness and reliability of adaptive control laws"],
     ["AID ERE",     "AID",                   "30 k€",  "2020",      "PI",          "Adaptive control of marine systems, Flinders mobility"],
+    ["CAM",         "Région Bretagne",       "—",      "2020",      "PI",          "Adaptive control of AUVs, with Flinders University"],
     ["SENI",        "Naval Group",           "400 k€", "2019–2024", "PI",          "Joint lab on intelligent embedded naval systems"],
     ["NAVIDRO",     "SHOM",                  "200 k€", "2018–2019", "PI",          "Precise AUV navigation for hydrography"],
+    ["ECGWifi",     "Own funding",           "5 k€",   "2016–2018", "PI",          "Portable ECG for the operating room (CHRU Brest)"],
     ["3i, BERISUAS","European projects",     "1 M€",   "2012–2016", "Partner",     "Coastal zone management with UAS"],
     ["SWARMS",      "PICS CNRS",             "20 k€",  "2012–2015", "PI",          "UAV management for monitoring, with Australia"],
-    ["Handivoile",  "—",                     "-",   "2012–2014", "Coordinator", "Robotised sailboat for disabled sailors"],
-    ["Vaimos",      "—",                     "-",   "2010–2013", "Participant", "Autonomous sailboat for ocean data (IFREMER)"],
-    ["PIROLA",      "CNES",                  "5 M€",   "2000–2009", "Coordinator", "Robust control for launchers"],
+    ["Handivoile",  "Own funding",           "5 k€",   "2012–2014", "Coordinator", "Robotised sailboat for disabled sailors"],
+    ["Vaimos",      "Own funding",           "5 k€",   "2010–2013", "Participant", "Autonomous sailboat for ocean data (IFREMER)"],
+    ["PIROLA",      "CNES",                  "2 M€",   "2000–2009", "Coordinator", "Robust control for launchers"],
   ],
 
-  supervisionSummary: "26 PhD students (18 defended, 8 ongoing) and 4 post-docs. 12 theses in international partnership (Australia, UK, Lebanon, China, Argentina). Six former PhD students now hold faculty positions in France, Australia, China and Argentina.",
+  supervisionSummary: "26 PhD students (18 defended, 8 ongoing) and 4 post-docs. 12 theses in international partnership (Australia, UK, Lebanon, China, Argentina). Six former PhD students now hold faculty positions in France, Australia, China and Argentina. K. Lagattu received the 2nd PhD prize of the SPIN doctoral school in 2026.",
 
   // Ongoing PhDs: [start year, name, topic, framework and co-supervisors]
   currentStudents: [
@@ -275,7 +277,7 @@ const SITE = {
   formerStudents: [
     ["2026", "D.M. Kaleel",    "Machine learning for soft robots interacting with their environment", "ENSTA / Queen Mary University of London", "Post-doc, ENSTA"],
     ["2025", "A. Haidar",      "Path planning and adaptive control of UAVs",                 "ENSTA / AUCE (Lebanon)", ""],
-    ["2025", "K. Lagattu",     "Fault-tolerant control of underwater robots with machine learning", "ENSTA / Flinders, Naval Group", "Exail"],
+    ["2025", "K. Lagattu",     "Fault-tolerant control of underwater robots with machine learning", "ENSTA / Flinders, Naval Group · 2nd PhD prize, SPIN doctoral school (2026)", "Exail"],
     ["2025", "K. Karam",       "UAV routing protocol for crop health management",            "ENSTA / Balamand University (Lebanon)", ""],
     ["2024", "A. Olivier",     "Deep learning for deep vein thrombosis in ultrasound imaging","With CHRU Brest", "Post-doc, Imperial College London"],
     ["2023", "Q. Ferdinand",   "Incremental learning for object classification",             "SENI Lab with Naval Group", ""],
@@ -303,7 +305,7 @@ const SITE = {
 
   publications: {
     // Counts shown as small tiles: [number, label]
-    counts: [["37", "Journal papers & chapters (18 in Q1)"], ["105", "Conference papers"], ["24", "Other contributions"], ["168", "Total"]],
+    counts: [["38", "Journal papers & chapters (18 in Q1)"], ["106", "Conference papers"], ["24", "Other contributions"], ["170", "Total (incl. 2 theses)"]],
     links: [
       { label: "HAL — full list", url: "https://cv.hal.science/benoit-clement" },
       { label: "Google Scholar",  url: "https://scholar.google.com/citations?user=w-E5RZwAAAAJ&hl=en" },
@@ -319,6 +321,7 @@ const SITE = {
       { year: "2022", text: "Q. Ferdinand, Q. Oliveau, G. Le Chenadec, P. Papadakis, B. Clement. Attenuating catastrophic forgetting by joint contrastive and incremental learning.", venue: "IEEE/CVF CVPR, New Orleans", url: "#" },
     ],
     talks: [
+      ["2024", "Plenary keynote: Scientific Challenges for Maritime Autonomy: an overview", "12th ICCMA, London"],
       ["2024", "Marine Robotics and Space Robotics Similarities", "i-SAIRAS, Brisbane"],
       ["2023", "Hybrid (autonomous/non-autonomous) Control Systems for Space Exploration", "ATSRC Space Workshop, Australia"],
       ["2016", "Optimization based control for Robots, solutions for the implementation issue", "Software and Hardware Architectures for Robots Control, Brest"],
@@ -343,7 +346,6 @@ const SITE = {
   international: [
     ["Australia",      "Flinders University, University of Adelaide, UniSA, IRL CROSSING (CNRS): visiting professor 2019–2020, Adjunct Professor since 2020; six joint or co-supervised PhDs; projects LOTUS and COLMOON."],
     ["United Kingdom", "Queen Mary University of London (K. Althoefer): joint PhD on soft robotics; University of Hertfordshire (P. Sarhadi): EPSRC project MAIC."],
-    ["Singapore",      "Nanyang Technological University: project COL-SEA-ROAD (2027)."],
     ["Lebanon",        "AUCE (A. Nasser) and Balamand University (M. Khaldi): three joint PhDs."],
     ["China",          "Ocean University of China, Qingdao: visiting professor (2014–2015), one joint PhD."],
     ["Argentina",      "Universidad Nacional de La Plata (F. Garelli): visiting professor (2017, 2019), one joint PhD."],
@@ -351,11 +353,12 @@ const SITE = {
   ],
 
   service: [
-    "International Program Committee of the IFAC World Congress (since 2015) and of IFAC CAMS (since 2020).",
+    "International Program Committee of the IFAC World Congress (since 2015), IFAC CAMS (since 2020) and IFAC Aerospace conferences (2002–2010).",
     "IFAC Technical Committees: Marine Systems and Robust Control (since 2020), Aerospace (2001–2009).",
     "Steering committees: LARIAD (AMIAD / ENSTA), SENI Lab (Naval Group), CORMORANT (Thales, 2020–2026).",
-    "Scientific Committee of the CNRS RTP Systèmes Aéronautiques et Spatiaux; International Robotic Sailing Conference committee (since 2012); MOQESM organising committee.",
-    "Expert for Hcéres; proposal reviews for ANR, the French-Norwegian Foundation and France Énergies Marines.",
+    "Scientific Committee of the CNRS RTP Systèmes Aéronautiques et Spatiaux; International Robotic Sailing Conference committee (since 2012); organising committee of IEEE ETECOM 2026 and of the MOQESM workshop (Brest).",
+    "GdR MACS (working group MOSAR) and GdR Robotique (marine robotics group, event organisation).",
+    "Expert for Hcéres; expert for ANR evaluations (since 2022); proposal reviews for the French-Norwegian Foundation and France Énergies Marines; evaluation of IP Paris calls for projects.",
     "Reviewer for journals and conferences in control and robotics (5 to 10 reviews per year).",
     "Recruitment committees: ENSTA (2026), Université de Montpellier (2022), Université de Brest (2020), ENSTA Bretagne (2015, 2018).",
     "Outreach: European Researchers’ Night and Fête de la Science, every year.",
@@ -380,7 +383,7 @@ const SITE = {
     ["1998", "Engineer & M.Sc.", "Engineering degree, Supélec; M.Sc. in Automatic Control and Signal Processing, Université Paris XI", ""],
   ],
 
-  lastUpdate: "November 2026",
+  lastUpdate: "December 2026",
 };
 /* ======================= END OF CONTENT ============================== */
 </script>
